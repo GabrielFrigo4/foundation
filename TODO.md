@@ -15,6 +15,6 @@
 
 ---
 
-## 🎯 Backlog & Tarefas
+## 📌 Backlog & Próximas Evoluções
 
 _Nenhuma tarefa pendente no momento._
