@@ -101,7 +101,7 @@ test:
 	$(UI) ok "Sintaxe de scripts validada!"
 audit: test
 	$(UI) step "Executando auditoria nos componentes do Foundation..."
-	if [ -f Sysutils/Makefile ]; then (cd Sysutils && $(MAKE) test) 2> "/dev/null" || true; fi
+	if [ -f Sysutils/Makefile ]; then (cd Sysutils && $(MAKE) check); fi
 	git submodule status | while read -r sha path rest; do \
 		case "$$sha" in \
 			U*) $(UI) err "Conflito no submódulo: $$path" >&2; exit 1 ;; \
@@ -208,3 +208,17 @@ actions-rerun:
 
 actions-cancel:
 	PYTHONDONTWRITEBYTECODE=1 python3 .scripts/actions.py cancel $(ACTIONS_REPOS)
+
+sync-template:
+	if [ -n "$(ONLY)" ]; then \
+		PYTHONDONTWRITEBYTECODE=1 python3 -B .scripts/sync-template.py --workspace-root . --only "$(ONLY)"; \
+	else \
+		PYTHONDONTWRITEBYTECODE=1 python3 -B .scripts/sync-template.py --workspace-root .; \
+	fi
+
+sync-template-check:
+	if [ -n "$(ONLY)" ]; then \
+		PYTHONDONTWRITEBYTECODE=1 python3 -B .scripts/sync-template.py --check --workspace-root . --only "$(ONLY)"; \
+	else \
+		PYTHONDONTWRITEBYTECODE=1 python3 -B .scripts/sync-template.py --check --workspace-root .; \
+	fi
