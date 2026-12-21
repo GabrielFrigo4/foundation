@@ -7,7 +7,7 @@ MAKEFLAGS += --no-print-directory -s
 # Makefile: Foundation Hub Orchestrator
 # ----------------------------------------------------------------
 
-.PHONY: actions actions-audit actions-logs actions-logs-all actions-rerun actions-cancel help clone pull upgit status test audit format prettier lint-format hooks ci main clean
+.PHONY: actions actions-audit actions-logs actions-logs-all actions-rerun actions-cancel help clone pull upgit status test audit format prettier lint-format hooks ci main clean sync-template sync-template-check
 
 REPOS = Sysutils Library "Raw Text"
 
