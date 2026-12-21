@@ -29,7 +29,12 @@ jobs:
               if: hashFiles('.gitmodules') != ''
               run: |
                   git submodule sync --recursive
-                  git submodule update --init --recursive || echo "Skipping private submodules without SSH key"
+                  git config --file .gitmodules --get-regexp '^submodule\..*\.path$' | while read -r _ sub_path; do
+                      if ! git submodule update --init --recursive -- "$sub_path"; then
+                          echo "Skipping private submodule: $sub_path"
+                          rm -rf "$sub_path/.git"
+                      fi
+                  done
 
             - name: Run Hub Shell Syntax Tests
               run: make test
