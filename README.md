@@ -1,10 +1,12 @@
 # ⚡ Foundation Hub
 
 > **Orquestrador Federado de Utilitários de Sistema, Preservação Técnica & Texto Puro**<br />
-> _O pilar fundacional do ecossistema de engenharia de Gabriel Frigo._
+> _O pilar fundacional do ecossistema de engenharia de Gabriel Frigo._<br />
+> 🌐 **Site oficial:** [https://fnd.gabrielfrigo.dev.br](https://fnd.gabrielfrigo.dev.br)
 
 <div align="center">
 
+[![Site](https://img.shields.io/badge/Site-fnd.gabrielfrigo.dev.br-0ea5e9?logo=googlechrome&logoColor=white)](https://fnd.gabrielfrigo.dev.br)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Standards: POSIX.1](https://img.shields.io/badge/Standards-POSIX.1-success.svg?logo=ieee&logoColor=white)](https://pubs.opengroup.org/onlinepubs/9699919799/)
 [![CI](https://github.com/GabrielFrigo4/foundation/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielFrigo4/foundation/actions/workflows/ci.yml)
