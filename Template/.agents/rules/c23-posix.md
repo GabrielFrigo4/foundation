@@ -23,7 +23,7 @@ Projetos derivados do `Foundation/Template` formam a camada fundacional do ecoss
 ## 3. Dependências, Permissões & Hermetismo
 
 - Zero dependências externas desnecessárias no núcleo de runtime: priorize C puro + libc POSIX ou Python 3.11+ stdlib.
-- Preserve modos octais exatos no índice Git (`0755` apenas para entrypoints executáveis e hooks; `0644` para bibliotecas *sourced*, código-fonte e documentação).
+- Preserve modos octais exatos no índice Git (`0755` apenas para entrypoints executáveis e hooks; `0644` para bibliotecas _sourced_, código-fonte e documentação).
 - Garanta hermetismo total: remover `.agents/` não pode quebrar build, testes, hooks ou execução em produção.
 
 ## 4. Documentação, Testes & Revisão
