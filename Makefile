@@ -14,8 +14,8 @@ PY  = $(PYTHON) -B -X utf8
 UI  = $(PY) .scripts/_ui.py
 HUB = $(PY) .scripts/hub.py
 
-REPOS         = Sysutils Library "Raw Text"
-ACTIONS_REPOS = . Sysutils Library "Raw Text"
+REPOS         = "Core POSIX" Library "Raw Text"
+ACTIONS_REPOS = . "Core POSIX" Library "Raw Text"
 
 .PHONY: actions actions-audit actions-logs actions-logs-all actions-rerun actions-cancel \
 	help clone pull upgit status test audit format prettier lint-format hooks ci main clean \

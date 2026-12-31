@@ -23,7 +23,7 @@
   <!-- Title & Subtitle -->
   <text x="88" y="256" fill="#e9eff8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1">Foundation Hub</text>
   <text x="88" y="318" fill="#e9eff8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="-0.5">O pilar fundacional do ecossistema.</text>
-  <text x="88" y="378" fill="#97aac3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="23">Utilitários minimalistas em C99/POSIX.1 (Sysutils), acervo</text>
+  <text x="88" y="378" fill="#97aac3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="23">Utilitários minimalistas em C99/POSIX.1 (Core POSIX), acervo</text>
   <text x="88" y="410" fill="#97aac3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="23">técnico preservado (Library) e base em texto puro (Raw Text).</text>
 
   <!-- Chips -->
@@ -41,6 +41,6 @@
   <!-- Technical marker -->
   <text x="1112" y="500" fill="#687b95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" text-anchor="end">4750 root:wheel // POSIX.1-2008</text>
   <line x1="88" y1="538" x2="1112" y2="538" stroke="#202c3d" stroke-width="1"/>
-  <text x="88" y="564" fill="#687b95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Sysutils, Library &amp; 9 coleções em texto puro</text>
+  <text x="88" y="564" fill="#687b95" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Core POSIX, Library &amp; 9 coleções em texto puro</text>
   <text x="1112" y="564" fill="#3dd6c6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" text-anchor="end">https://fnd.gabrielfrigo.dev.br/</text>
 </svg>

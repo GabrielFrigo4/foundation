@@ -24,7 +24,7 @@ O repositório **Foundation** é o ponto de entrada canônico para as ferramenta
 flowchart TD
     subgraph FH ["⚡ Foundation Hub"]
         direction LR
-        SU["🛠️ Sysutils<br/>Utilitários C99 / POSIX.1<br/>Controle via wheel (rtdo / rtgo)"]
+        SU["🛠️ Core POSIX<br/>Utilitários C99 / POSIX.1<br/>Controle via wheel (rtdo / rtgo)"]
         LB["📚 Library<br/>Acervo Curado CS & Math<br/>Preservação Digital Git + Releases"]
         RT["📝 Raw Text<br/>Manifestos, Handbooks<br/>Templates & Conhecimento Puro"]
     end
@@ -34,11 +34,11 @@ flowchart TD
 
 ## 🧩 Os Componentes do Foundation
 
-| Componente                  | Foco & Responsabilidade                                                        | Tecnologias Centrais    | Repositório Remoto                                                        |
-| :-------------------------- | :----------------------------------------------------------------------------- | :---------------------- | :------------------------------------------------------------------------ |
-| [**`Sysutils`**](Sysutils/) | Suíte minimalista de ferramentas e elevação de privilégios (`rtdo`, `rtgo`)    | C99, POSIX.1-2008, Make | [`GabrielFrigo4/core-posix`](https://github.com/GabrielFrigo4/core-posix) |
-| **`Library`**               | Acervo atemporal e preservação digital de bibliografia essencial em computação | Markdown, LaTeX, Git    | 🔒 Privado (`GabrielFrigo4/core-tech`)                                    |
-| **`Raw Text`**              | Base de conhecimento em texto puro, manifestos técnicos e templates            | Plain Text, POSIX Shell | 🔒 Privado (`GabrielFrigo4/raw-data`)                                     |
+| Componente                        | Foco & Responsabilidade                                                        | Tecnologias Centrais    | Repositório Remoto                                                        |
+| :-------------------------------- | :----------------------------------------------------------------------------- | :---------------------- | :------------------------------------------------------------------------ |
+| [**`Core POSIX`**](<Core POSIX/>) | Suíte minimalista de ferramentas e elevação de privilégios (`rtdo`, `rtgo`)    | C99, POSIX.1-2008, Make | [`GabrielFrigo4/core-posix`](https://github.com/GabrielFrigo4/core-posix) |
+| **`Library`**                     | Acervo atemporal e preservação digital de bibliografia essencial em computação | Markdown, LaTeX, Git    | 🔒 Privado (`GabrielFrigo4/library`)                                      |
+| **`Raw Text`**                    | Base de conhecimento em texto puro, manifestos técnicos e templates            | Plain Text, POSIX Shell | 🔒 Privado (`GabrielFrigo4/raw-text`)                                     |
 
 ---
 

@@ -28,11 +28,11 @@ if str(SCRIPT_DIR) not in sys.path:
 import _ui as ui  # noqa: E402
 
 HUB_NAME = 'Foundation'
-REPOS: tuple[str, ...] = ('Sysutils', 'Library', 'Raw Text')
+REPOS: tuple[str, ...] = ('Core POSIX', 'Library', 'Raw Text')
 EDITORS: tuple[str, ...] = ()
 ALL_REPOS: tuple[str, ...] = REPOS + EDITORS
 PRIVATE_REPOS: tuple[tuple[str, str], ...] = ()
-CLEAN_SUBDIRS: tuple[str, ...] = ('Sysutils', 'Library', 'Raw Text')
+CLEAN_SUBDIRS: tuple[str, ...] = ('Core POSIX', 'Library', 'Raw Text')
 CLEAN_EXTRA_DIRS: tuple[str, ...] = ()
 SKIP_OSS: bool = False
 HAS_GITMODULES_GUARD: bool = False
@@ -43,7 +43,7 @@ CHECK_GITIGNORE_PRIVATE: bool = False
 HOOKS_IN_PRIVATE: bool = False
 PORTFOLIO_PRETTIER: bool = False
 CLONE_ORDER: str = 'ssh_then_gh'
-AUDIT_EXTRA_MAKE_CHECK: tuple[tuple[str, str], ...] = (('Sysutils', 'check'),)
+AUDIT_EXTRA_MAKE_CHECK: tuple[tuple[str, str], ...] = (('Core POSIX', 'check'),)
 IS_ENVIRONMENT: bool = False
 
 COMMON_EXCLUDE_DIRS: frozenset[str] = frozenset({

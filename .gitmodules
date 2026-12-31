@@ -1,12 +1,12 @@
 [submodule "Sysutils"]
-	path = Sysutils
+	path = Core POSIX
 	url = https://github.com/GabrielFrigo4/core-posix.git
 	branch = main
 [submodule "Library"]
 	path = Library
-	url = https://github.com/GabrielFrigo4/core-tech.git
+	url = https://github.com/GabrielFrigo4/library.git
 	branch = main
 [submodule "Raw Text"]
 	path = Raw Text
-	url = https://github.com/GabrielFrigo4/raw-data.git
+	url = https://github.com/GabrielFrigo4/raw-text.git
 	branch = main
